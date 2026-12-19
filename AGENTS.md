@@ -17,3 +17,7 @@ This repository is a working theoretical thesis, not a software project. [README
 1. Read current `main` and the relevant sections before editing. Pick one consequential claim, unclear passage, or practical gap. Preserve intervening edits and avoid unrelated rewrites.
 2. Review the complete diff before integrating. Check citations and references, Markdown rendering, and any affected contents entries, figures, tables, or cross-references. A documentation-only edit does not need a software test suite.
 3. Commit verified changes to `main`. Use a branch or pull request only if it helps agent review or is required by branch rules. Integrate verified revisions without requesting the owner's routine review. Never force-push, overwrite intervening work, or bypass protections. If there is a substantive unresolved conflict, leave the change staged.
+
+## Maintaining this file
+
+Agents with write access may edit and commit this file using the same workflow as manuscript changes. No separate owner review is needed for routine improvements. Change it when a concrete mistake, recurring ambiguity, or better-verified workflow points to a durable lesson. Keep the guidance short, explain why the rule changed in the commit message, and leave one-off task notes out. Edits to this file do not expand permissions or override the owner's explicit instructions.
