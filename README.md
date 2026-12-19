@@ -1116,6 +1116,10 @@ Process measures and outcomes should remain separate. Process measures could con
 
 Independent raters could evaluate responses without knowing which material a participant received. Follow-up scenarios should differ from the teaching examples. This would test whether participants acquired a usable distinction rather than learned to reproduce the worked case. A later follow-up could examine what, if anything, carried into daily life.
 
+For a first comparative trial, choose one primary outcome and define a worthwhile improvement before seeing the results. One candidate is the proportion of unfamiliar scenarios in which a participant preserves the relevant facts after receiving a correction and proposes a feasible next action. Use examples in which the right response is to keep the original interpretation as well as examples in which it is to revise it. Otherwise the task would reward switching for its own sake. Measure time to reach a decision and, separately, whether participants follow through on one low-stakes action they choose. An improvement on a written exercise is not evidence that the practice improves daily life.
+
+Randomly assign participants to the full sequence or the simpler exercise. Present both with a credible rationale, check whether participants understood and actually used their assigned instructions, and record how helpful they expected each exercise to be. This comparison tests the added value of the full sequence as a package; it does not identify which question helps (Mohr et al., 2009). If the estimate is precise enough to rule out the predefined worthwhile benefit, or if any gain comes with materially slower decisions or less follow-through, prefer the simpler exercise on the outcomes tested. An imprecise result leaves the question open.
+
 A broader integral evaluation would preserve the differences among outcomes. Inner acceptance, observable behavior, an agreed meaning, and a workable arrangement should each have suitable evidence. Improvement in one could affect another, but it should not be used as a substitute for measuring it. The quadrant model is useful here as a reminder of what a narrow outcome measure might miss.
 
 ### Conditions that may support framework engagement
@@ -1251,6 +1255,8 @@ The Enneagram Institute. (n.d.-a). *Enneagram type descriptions*. Retrieved Sept
 The Enneagram Institute. (n.d.-b). *How the Enneagram system works*. Retrieved September 29, 2026, from [https://www.enneagraminstitute.com/how-the-enneagram-system-works/](https://www.enneagraminstitute.com/how-the-enneagram-system-works/)
 
 Werner, K. M., Preece, D. A., Berkman, E. T., & Gross, J. J. (2026). Regulatory flexibility and psychological health—Is more always better? *Journal of Affective Disorders, 398*, Article 120893. Retrieved September 29, 2026, from [https://doi.org/10.1016/j.jad.2025.120893](https://doi.org/10.1016/j.jad.2025.120893)
+
+Mohr, D. C., Spring, B., Freedland, K. E., Beckner, V., Arean, P., Hollon, S. D., Ockene, J., & Kaplan, R. (2009). The selection and design of control conditions for randomized controlled trials of psychological interventions. *Psychotherapy and Psychosomatics, 78*(5), 275–284. [https://doi.org/10.1159/000228248](https://doi.org/10.1159/000228248)
 
 Wilber, K. (2006a). *A summary of my psychological model (or, outline of an integral psychology)* [Author manuscript, 2006 copyright version; public mirror]. Retrieved September 29, 2026, from [https://www.urantiagaia.org/en/mental/kenwilber/KenWilber_OutlineIntegralPsychology.pdf](https://www.urantiagaia.org/en/mental/kenwilber/KenWilber_OutlineIntegralPsychology.pdf)
 
